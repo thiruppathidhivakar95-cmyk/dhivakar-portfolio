@@ -16,4 +16,6 @@ python -m http.server 8000
 Open `http://127.0.0.1:8000` in a browser.
 
 ## Deployment
-Designed for static hosting on GitHub Pages directly from the repository root (`/` on `main`).
+Hosted statically on GitHub Pages from `main` (`/`) at:
+- Repository: `https://github.com/thiruppathidhivakar95-cmyk/dhivakar-portfolio`
+- Live site: `https://thiruppathidhivakar95-cmyk.github.io/dhivakar-portfolio/`
